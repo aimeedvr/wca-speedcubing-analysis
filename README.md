@@ -2,7 +2,7 @@
 
 **By Aimee Dastin**
 
-Solving a standard 3x3x3 Rubik’s Cube in under five seconds puts a competitor in one of the rarest tiers in competitive speedcubing—a benchmark achieved by only a tiny fraction of the 39,482 active competitors registered with the World Cube Association (WCA) between 2022 and 2024.
+Solving a standard 3x3x3 Rubik’s Cube in under five seconds puts a competitor in one of the rarest tiers in competitive speedcubing, a benchmark achieved by only a tiny fraction of the 39,482 active competitors registered with the World Cube Association (WCA) between 2022 and 2024.
 
 To understand what separates world-record holders from the rest of the field, and to identify which rising competitors are on the verge of breaking into the upper ranks, I analyzed millions of official tournament attempts across 13 relational tables from the WCA public database.
 
