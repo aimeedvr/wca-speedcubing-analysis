@@ -31,7 +31,7 @@ To find "up-and-coming" speedcubers who haven't yet cracked the global elite, I 
 Ranking those candidates by total sub-10 second solves highlights five emerging competitors to watch:
 
 ![Top 5 Rising Speedcubers](chart2_up_and_comers.png)  
-**[Explore the interactive version of this chart on Datawrapper →](YOUR-DATAWRAPPER-LINK-HERE)**
+**[Explore the interactive version of this chart on Datawrapper →](https://datawrapper.dwcdn.net/TdCx4/1/)**
 
 * **Karol Piskorek (`2021PISK01`):** Ranked 10,180th globally with a 9.41-second personal best, Piskorek leads the group with **12 official sub-10 second solves**, showing the strongest consistency near the top-10,000 threshold.
 * **Bohdan Hromchak (`2012HROM01`):** Sitting right on the doorstep of the top 10,000 at rank 10,016 with a 9.38-second personal best and **10 official sub-10 solves**, cutting 3.70 seconds off his initial competition pace.
