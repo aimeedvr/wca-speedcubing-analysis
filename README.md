@@ -4,7 +4,7 @@
 
 Solving a standard 3x3x3 Rubik’s Cube in under five seconds puts a competitor in one of the rarest tiers in competitive speedcubing—a benchmark achieved by only a tiny fraction of the 39,482 active competitors registered with the World Cube Association (WCA) between 2022 and 2024.
 
-To understand what separates world-record holders from the rest of the field—and to identify which rising competitors are on the verge of breaking into the upper ranks—I analyzed millions of official tournament attempts across 13 relational tables from the WCA public database.
+To understand what separates world-record holders from the rest of the field, and to identify which rising competitors are on the verge of breaking into the upper ranks, I analyzed millions of official tournament attempts across 13 relational tables from the WCA public database.
 
 ---
 
@@ -12,9 +12,9 @@ To understand what separates world-record holders from the rest of the field—a
 
 World-record solves look effortless on video, often lasting barely three seconds. Currently, American speedcuber Max Park holds the official single-solve world record at **3.13 seconds**, set in June 2023, breaking Yusheng Du’s previous record of **3.47 seconds** from November 2018.
 
-But tournament records show that elite speed is built over hundreds of official competition attempts—not overnight breakthroughs.
+But tournament records show that elite speed is built over hundreds of official competition attempts, not overnight breakthroughs.
 
-Looking at the progression of the world’s top 10 ranked single-solve speedcubers, competitors completed an average of **510.5 official tournament solves** before logging their very first sub-5 second solve. Even the fastest riser in the top 10 needed nearly 100 official attempts, while others logged nearly 900 competition solves before breaking the barrier.
+Looking at the progression of the world’s top 10 ranked single-solve speedcubers, competitors completed an average of **510.5 official tournament solves** before logging their first sub-5 second solve. Even the fastest riser in the top 10 needed nearly 100 official attempts, while others logged nearly 900 competition solves before breaking the barrier.
 
 ![Max Park Solve Time Progression](chart1_max_park_trajectory.png)
 
@@ -43,7 +43,7 @@ Ranking those candidates by total sub-10 second solves highlights five emerging 
 
 ### Methodology & Limitations
 
-* **Data Source:** Public World Cube Association (WCA) database export (`Results_333`, `RanksSingle_333`, `Competitions`, `Persons`, and `RoundTypes`), covering official 3x3x3 tournament solves through 2024[cite: 38, 46].
-* **Definitions & Filtering:** "Active" speedcubers were defined as competitors who participated in at least two official WCA competitions between 2022 and 2024 (accounting for multi-round events)[cite: 38, 39]. Uncompleted attempts (`0`) and DNF/DNS penalties (`< 0`) were excluded prior to calculating solve trajectories[cite: 46].
+* **Data Source:** Public World Cube Association (WCA) database export (`Results_333`, `RanksSingle_333`, `Competitions`, `Persons`, and `RoundTypes`), covering official 3x3x3 tournament solves through 2024.
+* **Definitions & Filtering:** "Active" speedcubers were defined as competitors who participated in at least two official WCA competitions between 2022 and 2024 (accounting for multi-round events). Uncompleted attempts (`0`) and DNF/DNS penalties (`< 0`) were excluded prior to calculating solve trajectories.
 * **Limitations:** WCA records capture only official tournament solves, not the tens of thousands of at-home practice solves competitors complete between events. Additionally, the 2020–2021 competition gap reflects pandemic event cancellations rather than competitor inactivity.
 * **Source Code:** [View the full R script (`wca_speedcubing_analysis.R`)](wca_speedcubing_analysis.R)
